@@ -1,0 +1,1 @@
+git config --global alias.l "log --all --graph --decorate"
